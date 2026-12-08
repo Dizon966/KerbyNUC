@@ -17,11 +17,15 @@ I am a first year college student who knows little about programming.
 - Junior High School: Children of Fatima Mabalacat
 - Elementary: Children of Fatima Mabalacat
 ## ❤️ I Love:
-🤗 Doing stuff with my friends
+🤗 Doing stuff with my friends.
+
 🎮 Playing video games.
-🤓 Watching romcom anime
-😝 BLK 513 my fav and COCO milktea
-😂 Ragebaiting people
+
+🤓 Watching romcom anime.
+
+😝 BLK 513 my fav and COCO milktea.
+
+😂 Ragebaiting people.
 
 ## 🌟 My Projects
 📂 Midterm Lab Task 1 - [Resume writing Using HTML](LabTask1/test.md)   
