@@ -6,12 +6,12 @@ Welcome to my **Web Development Portfolio**! This portfolio contains my WS101 la
 ## 😼 About Me
 I am a first year college student who knows little about programming. 
 
-## 🌟 What I Believe In:
+## 💁🏽 What I Believe In:
 - When i rest, i rust. 👌🏼
 - Discipline beats talent. 😎
 - Every little blessing counts. 🙏
 
-## 🌟 Education
+## 📚 Education
 - College: Bachelor of Science in Informtion Technology
 - Senior High School: National University Clark
 - Junior High School: Children of Fatima Mabalacat
