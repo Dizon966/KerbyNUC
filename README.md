@@ -28,5 +28,5 @@ I am a first year college student who knows little about programming.
 😂 Ragebaiting people.
 
 ## 🌟 My Projects
-📂 Midterm Lab Task 1 - [Resume writing Using HTML](LabTask1/test.md)   
-📂 Midterm Lab Task 2 - [Using Tables and Lists in HTML]()
+📂 Midterm Lab Task 1 - [Lab task 1](LabTask1/test.md)   
+📂 Midterm Lab Task 2 - [Lab task 2](LabTask2/test.md) 
