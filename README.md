@@ -1,7 +1,7 @@
 # Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Kerby, Welcome to my Portfolio
 <img src="beboy.jpeg" width="20%">
 
-Welcome to my **Web Development Portfolio**! This portfolio contains my WS101 lab exercises, showcasing my skills in organizing, managing, and handling data based on what I learned in class. It reflects my progress and understanding of the subject.
+Welcome to my **Portfolio**!!
 
 ## 😼 About Me
 I am a first year college student who knows little about programming. 
