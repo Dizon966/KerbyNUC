@@ -3,28 +3,25 @@
 
 Welcome to my **Web Development Portfolio**! This portfolio contains my WS101 lab exercises, showcasing my skills in organizing, managing, and handling data based on what I learned in class. It reflects my progress and understanding of the subject.
 
-## 🌟 About Me
-I am a friendly and kind person who loves to learn new things. I enjoy spending time with my family and friends. Meeting new people and making new friends brings me joy. 
+## 😼 About Me
+I am a first year college student who knows little about programming. 
 
 ## 🌟 What I Believe In:
-- Respect and kindness are important in life. 🤝
-- Hard work and patience are the keys to success. 💪
+- When i rest, i rust. 👌🏼
+- Discipline beats talent. 😎
 - Every little blessing counts. 🙏
 
 ## 🌟 Education
-- Post Graduate: Doctor in Information Technology (DIT) - Ongoing (AUF)
-- Masters: Master in Informtion Technology(MIT)
-- College: Bachelor of Science in COmputer Science (HAU)
-- High School:Holy Angel University
-- Elementary
+- College: Bachelor of Science in Informtion Technology
+- Senior High School: National University Clark
+- Junior High School: Children of Fatima Mabalacat
+- Elementary: Children of Fatima Mabalacat
 ## ❤️ I Love:
-☕ Coffee – it's my fuel for productivity!
-🎮 Playing video games and grinding for hours.
-🎧 Listening to music while working
-🌙 Late-night coding when the world is silent.
-🍕 Pizza – because it's the ultimate developer snack!
-🚀 Exploring new technologies and building cool projects.
-😂 Sharing memes and funny coding moments.
+🤗 Doing stuff with my friends
+🎮 Playing video games.
+🤓 Watching romcom anime
+😝 BLK 513 my fav and COCO milktea
+😂 Ragebaiting people
 
 ## 🌟 My Projects
 📂 Midterm Lab Task 1 - [Resume writing Using HTML](LabTask1/test.md)   
