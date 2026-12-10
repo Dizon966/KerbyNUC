@@ -4,7 +4,7 @@
 Welcome to my **Portfolio**!!
 
 ## 😼 About Me
-Hi, I’m Dustine Kerby M. Dizon, a first-year BSIT student at National University Clark. I’m at the starting line of my programming journey, currently learning the fundamentals and building my skills one project at a time. Outside of coding, I’m an easygoing, friendly guy who’s always down for a good time, loves basketball and gaming, and is always open to new experiences and connections.
+First-year BSIT student at National University Clark. I’m at the starting line of my programming journey, currently learning the fundamentals and building my skills one project at a time. Outside of coding, I’m an easygoing, friendly guy who’s always down for a good time, loves basketball and gaming, and is always open to new experiences and connections.
 
 ## 💁🏽 What I Believe In:
 - When i rest, i rust. 👌🏼
