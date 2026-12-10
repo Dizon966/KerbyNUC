@@ -4,7 +4,7 @@
 Welcome to my **Portfolio**!!
 
 ## 😼 About Me
-I am a first year college student who knows little about programming. 
+Hi, I’m Dustine Kerby M. Dizon, a first-year BSIT student at National University Clark. I’m at the starting line of my programming journey, currently learning the fundamentals and building my skills one project at a time. Outside of coding, I’m an easygoing, friendly guy who’s always down for a good time, loves basketball and gaming, and is always open to new experiences and connections.
 
 ## 💁🏽 What I Believe In:
 - When i rest, i rust. 👌🏼
@@ -32,3 +32,8 @@ I am a first year college student who knows little about programming.
 📂 Midterm Lab Task 2 - [Lab task 2](LabTask2/test.md) 
 
 📂 Midterm Lab Task 3 - [Lab task 3](LabTask3/test.md) 
+
+## 💁🏽 Connect with me!!
+Facebook: Kerby Manuyag Dizon
+Gmail: dizondustine27@gmail.com
+Instagram: @beboyyyyyyy_
