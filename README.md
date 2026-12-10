@@ -29,11 +29,14 @@ Hi, I’m Dustine Kerby M. Dizon, a first-year BSIT student at National Universi
 
 ## 🌟 My Projects
 📂 Midterm Lab Task 1 - [Lab task 1](Labtask1/array)
+
 📂 Midterm Lab Task 2 - [Lab task 2](LabTask2/test.md) 
 
 📂 Midterm Lab Task 3 - [Lab task 3](LabTask3/test.md) 
 
 ## 💁🏽 Connect with me!!
 Facebook: Kerby Manuyag Dizon
+
 Gmail: dizondustine27@gmail.com
+
 Instagram: @beboyyyyyyy_
