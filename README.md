@@ -28,7 +28,7 @@ First-year BSIT student at National University Clark. I’m at the starting line
 😂 Ragebaiting people.
 
 ## 🌟 My Projects
-📂 Midterm Lab Task 1 - [Lab task 1](Labtask1/array)
+📂 Midterm Lab Task 1 - [Lab task 1](Labtask1/ITE105_DIZON_DUSTINEKERBY_ARRAY.pdf)
 
 📂 Midterm Lab Task 2 - [Lab task 2](LabTask2/test.md) 
 
