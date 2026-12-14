@@ -32,7 +32,7 @@ First-year BSIT student at National University Clark. I’m at the starting line
 
 📂 Midterm Lab Task 2 - [Lab task 2](Labtask2/ITE105_DIZON_DUSTINEKERBY_3DIM.pdf) 
 
-📂 Midterm Lab Task 3 - [Lab task 3](LabTask3/test.md) 
+📂 Midterm Lab Task 3 - [Lab task 3](Labtask3/test.md) 
 
 ## 💁🏽 Connect with me!!
 Facebook: Kerby Manuyag Dizon
